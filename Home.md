@@ -1,0 +1,3 @@
+**PG-origins Wiki**
+
+How life began on Earth remains one of the most confounding questions in science. It is also a challenge that many believe is an opportunity to unify many branches of study (physics, biology, chemistry, philosophy, etc) towards a single goal. This project applies modern population genetic theory to early Earth scenarios where natural selection acts on different levels ('phenotype', 'genotype') and with varying algorithms. Our ultimate goal is to understand natural selection dynamics in early Earth systems using _in silico_ evolution.
